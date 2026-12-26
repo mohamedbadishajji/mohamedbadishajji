@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-small.svg">
-  <img src="assets/hero.svg" width="100%" alt="Mohamed Badis Hajji. I build AI agents, RAG assistants and full-stack apps. Computer engineering student at ENICarthage, Tunis.">
+  <source media="(max-width: 600px)" srcset="assets/header-small.svg">
+  <img src="assets/header.svg" width="100%" alt="Mohamed Badis Hajji, Computer Engineering Student, Full-Stack and AI. Building full-stack apps that actually ship, RAG assistants and AI agents.">
 </picture>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-17153B?style=for-the-badge&logo=vercel&logoColor=white)](https://mohamed-badis-portfolio.vercel.app/)
