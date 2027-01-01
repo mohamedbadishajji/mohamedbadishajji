@@ -30,6 +30,21 @@ fun_fact: I fix WSL2/Docker networking bugs at 2 AM for sport
 <img src="https://skillicons.dev/icons?i=python,fastapi,java,spring,ts,js,react,nextjs,tailwind,cpp,postgres,mysql,supabase,docker,aws,azure,git,github,linux,vscode&theme=dark&perline=10" alt="Python, FastAPI, Java, Spring, TypeScript, JavaScript, React, Next.js, Tailwind, C++, PostgreSQL, MySQL, Supabase, Docker, AWS, Azure, Git, GitHub, Linux, VS Code">
 </div>
 
+## Proof
+
+Click a card to check it. The scores out of 20 come from small tests, and each page explains their limits.
+
+<div align="center">
+
+<a href="https://github.com/mohamedbadishajji/quorum#tests"><img src="assets/proof-tests.svg" width="400" alt="AI agents: 774 automated tests behind Quorum's six AI agents."></a>
+<a href="https://github.com/mohamedbadishajji/quorum/blob/main/docs/details.md#filtre-contre-les-manipulations"><img src="assets/proof-security.svg" width="400" alt="Cyber security: 13 of 20 new attack messages caught by Quorum's first filter. The price check still stands behind it."></a>
+<a href="https://github.com/mohamedbadishajji/doclens#invented-pdfs-which-you-can-repeat"><img src="assets/proof-rag.svg" width="400" alt="RAG assistants: 20 of 20 right answers from DocLens on sample PDFs you can try."></a>
+<a href="https://github.com/mohamedbadishajji/doclens#private-pdfs"><img src="assets/proof-evaluation.svg" width="400" alt="AI evaluation: 18 of 20 right answers from DocLens on two real reports, with the two misses explained."></a>
+<a href="https://ai-support-agent-black.vercel.app"><img src="assets/proof-live.svg" width="400" alt="Full-stack apps: Support Signal is live and answers in each customer's language."></a>
+<a href="https://mohamedbadishajji.github.io/quorum/"><img src="assets/proof-film.svg" width="400" alt="Visual storytelling: a 77-second film that follows one sale from hello to payment."></a>
+
+</div>
+
 ## Projects
 
 Each card shows what the project does. Click one to open its code.
